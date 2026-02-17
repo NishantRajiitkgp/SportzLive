@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+.npm
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+.cache/
+.parcel-cache/
+.serverless/
+.fusebox/
+.dynamodb/
+.terraform/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+
+# Misc
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.turbo
+coverage/
+.nyc_output/
+*.pem
